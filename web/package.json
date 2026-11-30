@@ -12,20 +12,20 @@
     "smoke": "node tests/smoke.mjs"
   },
   "devDependencies": {
-    "@sveltejs/vite-plugin-svelte": "^7.3.0",
-    "@tsconfig/svelte": "^5.0.8",
+    "@sveltejs/vite-plugin-svelte": "^7.3.2",
+    "@tsconfig/svelte": "^5.0.9",
     "@types/katex": "^0.16.8",
     "@types/node": "^24.13.3",
-    "playwright-core": "^1.63.0",
-    "svelte": "^5.57.0",
-    "svelte-check": "^4.7.6",
+    "playwright-core": "^1.65.1",
+    "svelte": "^5.59.2",
+    "svelte-check": "^4.7.8",
     "typescript": "~6.0.2",
-    "vite": "^8.3.0",
-    "vitest": "^5.0.3"
+    "vite": "^8.4.0",
+    "vitest": "^5.1.2"
   },
   "dependencies": {
-    "katex": "^0.19.0",
-    "marked": "^18.0.14",
+    "katex": "^0.19.1",
+    "marked": "^18.3.0",
     "uplot": "^1.6.32"
   }
 }
