@@ -205,6 +205,7 @@
       en: 'Industry figures (RTE, Enedis, ENTSO-E) are teaching orders of magnitude: see the sources table in the documentation. Progress is saved in this browser only.',
     })}
   </footer>
+  <p class="version">v{__APP_VERSION__} · {import.meta.env.PROD ? 'production' : 'development'}</p>
 </div>
 
 <style>
@@ -476,6 +477,11 @@
   footer {
     color: var(--muted);
     font-size: 12.5px;
+  }
+  .version {
+    color: var(--muted);
+    font-size: 12px;
+    margin: 8px 0 0;
   }
   @media (max-width: 760px) {
     .hero {
